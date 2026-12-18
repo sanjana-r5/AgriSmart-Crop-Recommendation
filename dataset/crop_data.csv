@@ -1,0 +1,2 @@
+
+record_id,district,season,soil_type,temperature_c,humidity_percent,rainfall_mm,nitrogen,phosphorus,potassium,ph,irrigation,crop_label,data_source
